@@ -18,9 +18,9 @@ Available now for **zero credits**. That’s right, folks. For less than the pri
 
 ## See it in action
 
-[**▶ Watch the 23-second field test**](https://raw.githubusercontent.com/eelcogg/carnivores_handgrenade_mod/main/media/Carnivores-Highlights.mp4) · 720p with sound
+[![Animated preview of both hunts. Click for the video with sound.](images/field-test.gif)](https://github.com/eelcogg/carnivores_handgrenade_mod/blob/main/media/Field-Test.mp4)
 
-[![Gameplay preview of a dinosaur in a forest clearing](images/gameplay.jpg)](https://raw.githubusercontent.com/eelcogg/carnivores_handgrenade_mod/main/media/Carnivores-Highlights.mp4)
+[**▶ Watch with sound**](https://github.com/eelcogg/carnivores_handgrenade_mod/blob/main/media/Field-Test.mp4) · 23 seconds · 720p · 6.4 MB · [Original MP4 (39 MB)](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/media/Carnivores-Highlights.mp4)
 
 First, the hunter takes down a dinosaur. Then a tree takes down the hunter.
 
