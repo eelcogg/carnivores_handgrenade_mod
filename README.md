@@ -2,32 +2,30 @@
 
 <img align="right" width="100" alt="Hand Grenade menu icon" src="images/HandGrenade.png">
 
-You spent twenty minutes crouching in a fern. You checked the wind. You bought the cover scent. A Stegosaurus finally stepped into the clearing.
+**Looking to take down big game? Tired of guns that require skill and expect you to actually aim?**
 
-Then you remembered what you put in the pistol slot.
+Have you ever lined up the perfect shot, held your breath, squeezed the trigger… and missed an animal the size of a school bus?
 
-**Arc Grenade World v0.17.1** brings the hand grenade to *Carnivores: Dinosaur Hunter HD* on the **2.7.0 PC port**. It’s free in the hunt menu. The ferry back to camp may be a little awkward.
+**Boy, do we have a product for you!**
+
+Introducing the **Hand Grenade** for *Carnivores: Dinosaur Hunter HD*. Why settle for missing one dinosaur at a time when you could miss an entire herd?
+
+Available now for **zero credits**. That’s right, folks. For less than the price of a single pistol round, you too can turn a relaxing afternoon of hunting into a mass migration.
+
+**Arc Grenade World v0.17.1** · **PC port 2.7.0**
 
 [**Download ArcGrenadeWorld.zip**](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/ArcGrenadeWorld.zip) · [Get the 2.7.0 PC port](https://github.com/DinoHunter213/Carnivores-Modding-API/releases/tag/v2.7.0)
 
 ![Rendered animation poses showing the hunter holding the grenade, pulling the ring and throwing](images/Throw-poses.png)
 
-## Field report from an unusually quiet island
+## But wait, there’s more!
 
-**09:14:00** — A metallic ping. A beautiful throw. Excellent form.
+- **Area damage!** Finally, a hunting accessory for people who consider “somewhere over there” a perfectly good answer to “Where’s the vital organ?”
+- **Real 3D physics!** It bounces off trees, sinks in water and occasionally comes back to see how you’re doing.
+- **Premium sound effects!** Enjoy the metallic ping, the clatter of that first landing on dry ground and the unmistakable sound of every dinosaur on the island cancelling its plans.
+- **A complimentary 2.5 seconds to reconsider!** The countdown starts at release. If you’re still too close when it goes off, you’ll get an exclusive message explaining why your hunt just ended.
 
-**09:14:01** — A distinct clatter from the wrong side of a tree.
-
-**09:14:02.5** — Every animal in sight has somewhere else to be.
-
-**09:14:03** — The trophy room remains exactly as you left it.
-
-## What to expect
-
-- **A proper 3D grenade.** It tumbles, bounces off scenery and sinks in water. That tree you thought was just decoration has an important supporting role.
-- **Three sound cues.** You’ll hear the throw, the first landing on dry ground and the explosion. Occasionally, the second one sounds alarmingly close.
-- **A 2.5-second countdown from release.** The blast can kill your hunter too. The game even has a special message for the occasion.
-- **A very effective way to find out how many dinosaurs were hiding nearby.** By default, animals across your viewing distance can hear the blast. Press **F1** to adjust the hearing range and choose which species flee.
+**Already own a dinosaur call?** Great news! This does the opposite. By default, animals as far away as you can see can hear the explosion. Press **F1** to adjust the hearing range and choose which species flee.
 
 ## Installation
 
@@ -36,13 +34,13 @@ Then you remembered what you put in the pistol slot.
 3. Restart the game, open **MODS** and enable **Arc Grenade World**.
 4. Find **Hand Grenade** on the extra weapon selection page.
 
-**Packing tip** — The grenade shares the pistol slot, so you’ll have to choose between them. You can still bring the double-barrel shotgun in case the island gets too quiet again.
+**Can I keep my double-barrel shotgun?** Absolutely. The grenade shares the pistol slot, so only the pistol has to stay home.
 
 You’ll need your own game data. This mod targets *Dinosaur Hunter HD* on the 2.7.0 PC port. It hasn’t been tested with *Ice Age* or the original 1999 *Carnivores 2*.
 
 ## What’s new in v0.17.1
 
-The hunter now holds and throws the grenade with the right hand while the left pulls the ring. Timing and sound effects are unchanged. Any remaining errors in judgment are yours.
+The hunter now holds and throws the grenade with the right hand while the left pulls the ring. Timing and sound effects are unchanged.
 
 ## For the curious
 
