@@ -16,6 +16,14 @@ Available now for **zero credits**. That’s right, folks. For less than the pri
 
 [**Download ArcGrenadeWorld.zip**](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/ArcGrenadeWorld.zip) · [Get the 2.7.0 PC port](https://github.com/DinoHunter213/Carnivores-Modding-API/releases/tag/v2.7.0)
 
+## See it in action
+
+[**▶ Watch the 23-second field test**](https://raw.githubusercontent.com/eelcogg/carnivores_handgrenade_mod/main/media/Carnivores-Highlights.mp4) · 720p with sound
+
+[![Gameplay preview of a dinosaur in a forest clearing](images/gameplay.jpg)](https://raw.githubusercontent.com/eelcogg/carnivores_handgrenade_mod/main/media/Carnivores-Highlights.mp4)
+
+First, the hunter takes down a dinosaur. Then a tree takes down the hunter.
+
 ![Rendered animation poses showing the hunter holding the grenade, pulling the ring and throwing](images/Throw-poses.png)
 
 ## But wait, there’s more!
