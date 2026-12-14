@@ -2,11 +2,13 @@
 
 <img align="right" width="100" alt="Hand Grenade menu icon" src="images/HandGrenade.png">
 
-**Arc Grenade World v0.17.0** adds a free Hand Grenade entry to the weapon menu in *Carnivores: Dinosaur Hunter HD* for the **2.7.0 PC port**. You can carry it alongside the double-barrel shotgun. It shares the pistol slot, so choose either the pistol or the grenade for each hunt.
+**Arc Grenade World v0.17.1** adds a free Hand Grenade entry to the weapon menu in *Carnivores: Dinosaur Hunter HD* for the **2.7.0 PC port**. You can carry it alongside the double-barrel shotgun. It shares the pistol slot, so choose either the pistol or the grenade for each hunt.
 
 [**Download ArcGrenadeWorld.zip**](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/ArcGrenadeWorld.zip) · [Get the 2.7.0 PC port](https://github.com/DinoHunter213/Carnivores-Modding-API/releases/tag/v2.7.0)
 
 ![Rendered preview of the first-person hand animation](images/Throw-poses.png)
+
+**New in v0.17.1** — The right hand now holds and throws the grenade while the left hand pulls the ring. Timing and sound effects are unchanged.
 
 ## Installation
 
