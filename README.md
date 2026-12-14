@@ -10,7 +10,7 @@ Have you ever lined up the perfect shot, held your breath, squeezed the trigger�
 
 Introducing the **Hand Grenade** for *Carnivores: Dinosaur Hunter HD*. Why settle for missing one dinosaur at a time when you could miss an entire herd?
 
-Available now for **zero credits**. That’s right, folks. For less than the price of a single pistol round, you too can turn a relaxing afternoon of hunting into a mass migration.
+Available now for **zero credits**. That’s right, folks. For less than the price of a single pistol round, you too can turn a relaxing afternoon of hunting into a mass extinction event.
 
 **Arc Grenade World v0.17.1** · **PC port 2.7.0**
 
