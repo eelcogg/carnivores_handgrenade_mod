@@ -1,0 +1,20 @@
+carnivores_character
+[general]
+title = Arc
+model = arcplume.3dn
+[animations]
+count = 6
+animation_id 0
+file = arcbloom
+animation_id 1
+file = arcbloom
+animation_id 2
+file = arcbloom
+animation_id 3
+file = arcbloom
+animation_id 4
+file = arcbloom
+animation_id 5
+file = arcbloom
+[sounds]
+count = 0

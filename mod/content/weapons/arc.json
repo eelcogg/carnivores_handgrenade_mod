@@ -1,0 +1,1 @@
+{"id": "arc_grenade", "pellets": 1, "loudness": 0, "projectileSpeed": 0, "recoil": 0, "file": "arcgrip", "rateFromAnimation": true, "name": "Hand Grenade", "info": "A timed throwable.\nExplodes 2.5 seconds after release.", "icon": "arcicon.tga", "iconLocked": "arclock.tga", "base": "pistol", "price": 0, "ammoPrice": 0, "magazine": 2}

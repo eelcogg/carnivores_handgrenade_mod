@@ -1,0 +1,20 @@
+carnivores_character
+[general]
+title = Arc
+model = arcbody.3dn
+[animations]
+count = 6
+animation_id 0
+file = arcspin
+animation_id 1
+file = arcspin
+animation_id 2
+file = arcspin
+animation_id 3
+file = arcspin
+animation_id 4
+file = arcspin
+animation_id 5
+file = arcspin
+[sounds]
+count = 0

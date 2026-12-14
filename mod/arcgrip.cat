@@ -1,0 +1,16 @@
+carnivores_character
+[general]
+title = Arc
+model = arcgrip.3dn
+[animations]
+count = 4
+animation_id 0
+file = arcgrip0
+animation_id 1
+file = arcgrip1
+animation_id 2
+file = arcgrip2
+animation_id 3
+file = arcgrip3
+[sounds]
+count = 0
