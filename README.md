@@ -23,9 +23,9 @@ Available now for **zero credits**. That’s right, folks. For less than the pri
 - **Area damage!** Finally, a hunting accessory for people who consider “somewhere over there” a perfectly good answer to “Where’s the vital organ?”
 - **Real 3D physics!** It bounces off trees, sinks in water and occasionally comes back to see how you’re doing.
 - **Premium sound effects!** Enjoy the metallic ping, the clatter of that first landing on dry ground and the unmistakable sound of every dinosaur on the island cancelling its plans.
-- **A complimentary 2.5 seconds to reconsider!** The countdown starts at release. If you’re still too close when it goes off, you’ll get an exclusive message explaining why your hunt just ended.
+- **A complimentary 2.5 seconds to reconsider!** The countdown starts at release. If you’re still too close when it goes off, well... 
 
-**Already own a dinosaur call?** Great news! This does the opposite. By default, animals as far away as you can see can hear the explosion. Press **F1** to adjust the hearing range and choose which species flee.
+**Already own a dinosaur call?** Great news! This does the opposite. Animals as far away as you can see can hear the explosion and run for their lives. Press **F1** to adjust the hearing range and choose which species flee.
 
 ## Installation
 
@@ -34,9 +34,7 @@ Available now for **zero credits**. That’s right, folks. For less than the pri
 3. Restart the game, open **MODS** and enable **Arc Grenade World**.
 4. Find **Hand Grenade** on the extra weapon selection page.
 
-**Can I keep my double-barrel shotgun?** Absolutely. The grenade shares the pistol slot, so only the pistol has to stay home.
-
-You’ll need your own game data. This mod targets *Dinosaur Hunter HD* on the 2.7.0 PC port. It hasn’t been tested with *Ice Age* or the original 1999 *Carnivores 2*.
+**Can I keep my regular guns?** Absolutely! Grenades occupy the pistol slot, so your trusty sidearm will have to sit this hunt out. You can pair them with any other weapon.
 
 ## What’s new in v0.17.1
 
