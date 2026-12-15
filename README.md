@@ -12,7 +12,7 @@ Introducing the **Hand Grenade** for *Carnivores: Dinosaur Hunter HD*. Why settl
 
 Available now for **zero credits**. That’s right, folks. For less than the price of a single pistol round, you too can turn a relaxing afternoon of hunting into a mass extinction event.
 
-**Arc Grenade World v0.17.1** · **PC port 2.7.0**
+**Hand Grenade Mod v0.17.2** · **PC port 2.7.0**
 
 [**Download ArcGrenadeWorld.zip**](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/ArcGrenadeWorld.zip) · [Get the 2.7.0 PC port](https://github.com/DinoHunter213/Carnivores-Modding-API/releases/tag/v2.7.0)
 
@@ -39,10 +39,18 @@ First, the hunter takes down a dinosaur. Then a tree takes down the hunter.
 
 1. Download [**ArcGrenadeWorld.zip**](https://github.com/eelcogg/carnivores_handgrenade_mod/raw/main/ArcGrenadeWorld.zip) and leave it zipped.
 2. Put it in the `mods` folder next to `carnivores.exe`. If you’re upgrading, replace the previous ZIP and disable any older Arc Grenade variants.
-3. Restart the game, open **MODS** and enable **Arc Grenade World**.
+3. Restart the game, open **MODS** and enable **Hand Grenade Mod**.
 4. Find **Hand Grenade** on the extra weapon selection page.
 
 **Can I keep my regular guns?** Absolutely! Grenades occupy the pistol slot, so your trusty sidearm will have to sit this hunt out. You can pair them with any other weapon.
+
+## Community release v0.17.2
+
+Same gameplay as v0.17.1, packaged for the community catalogue with the permanent ID `hand_grenade` and Mod API 7. Install only one copy. If you already have Arc Grenade World, disable the older version before enabling this one.
+
+### Credits and reuse
+
+Original mod code, models, textures and animations by eelcogg, created with AI assistance, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The three audio clips are edits of [Grenade Sound Effect (NO Copyright) by The Audio Horizon SFX](https://www.youtube.com/watch?v=UYqNUo7GioU), used separately under the creator’s unrestricted royalty-free terms. See [credits](mod/CREDITS.txt).
 
 ## What’s new in v0.17.1
 
@@ -52,6 +60,6 @@ The hunter now holds and throws the grenade with the right hand while the left p
 
 The [mod directory](mod/) contains the unpacked download. [main.lua](mod/main.lua) handles gameplay. The [content folder](mod/content/) contains the menu entry and the hidden entities that give the grenade and explosion their 3D models.
 
-To package your edits, zip the contents of `mod/` with `mod.json` and `main.lua` at the archive root.
+To package your edits, copy the contents of `mod/` into a folder named `hand_grenade` and zip that folder.
 
 Built with the [Carnivores Modding API](https://dinohunter213.github.io/Carnivores-Modding-API/). The animation preview above is a model render.

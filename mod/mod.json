@@ -1,1 +1,11 @@
-{"name": "Arc Grenade World", "version": "0.17.1", "games": ["dinohunter"], "main": "main.lua", "api": 3, "description": "Hand Grenade is a separate menu choice sharing the pistol slot. Compatible with the double-barrel shotgun."}
+{
+  "name": "Hand Grenade Mod",
+  "version": "0.17.2",
+  "games": [
+    "dinohunter"
+  ],
+  "main": "main.lua",
+  "api": 7,
+  "description": "Tired of missing targets the size of a school bus? Try a hand grenade. Includes custom animations, bouncing, positional audio and adjustable animal reactions.",
+  "author": "eelcogg"
+}

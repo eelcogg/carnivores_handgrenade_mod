@@ -1,0 +1,14 @@
+Hand Grenade Mod 0.17.2 by eelcogg
+https://github.com/eelcogg/carnivores_handgrenade_mod
+Original code, models, textures and animations by eelcogg, created with AI assistance.
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Audio is separately credited and excluded from the CC BY grant.
+Grenade Sound Effect (NO Copyright) by The Audio Horizon SFX
+https://www.youtube.com/watch?v=UYqNUo7GioU
+Used under the creator's unrestricted royalty-free permission.
+Edited into throw, landing and explosion clips and converted to WAV.
+
+Built for the Carnivores PC port 2.7.0 using the Carnivores Modding API.
+https://dinohunter213.github.io/Carnivores-Modding-API/
